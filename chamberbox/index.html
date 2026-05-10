@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>チャンバーボックス計算表</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header-section">
+            <h1>チャンバーボックス計算表</h1>
+            <button class="download-btn" id="downloadBtn">
+                <span class="pdf-icon">📄</span>
+                <span>PDFダウンロード</span>
+            </button>
+        </div>
+
+        <button class="add-row-btn" id="addRowBtn">
+            <span class="plus-icon">➕</span>
+            <span>行を追加</span>
+        </button>
+
+        <table id="dataTable">
+            <thead>
+                <tr>
+                    <th>番号</th>
+                    <th>項目</th>
+                    <th>幅(m) W</th>
+                    <th>奥行(m) D</th>
+                    <th>高さ(m) H</th>
+                    <th>厚さ(㎜) t</th>
+                    <th class="yellow-header">㎡所数</th>
+                    <th>1㎡所当り の㎡</th>
+                    <th>合計 (㎡)</th>
+                    <th>操作</th>
+                </tr>
+            </thead>
+            <tbody id="tableBody">
+                <!-- Rows will be added dynamically -->
+            </tbody>
+            <tfoot>
+                <tr class="total-row">
+                    <td colspan="2">合計</td>
+                    <td id="totalW">0.00</td>
+                    <td id="totalD">0.00</td>
+                    <td id="totalH">0.00</td>
+                    <td id="totalT">0.00</td>
+                    <td id="totalQty">0</td>
+                    <td id="totalPerUnit">0.00</td>
+                    <td id="totalTotal">0.00</td>
+                    <td></td>
+                </tr>
+            </tfoot>
+        </table>
+    </div>
+<script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,105 @@
+{
+  "exchangeRate": 156.2,
+  "items": [
+    {
+      "item": "有孔折板",
+      "material": "st1.5",
+      "finish": "両面粉体焼付",
+      "qty": 200,
+      "steel_usd": 44.95,
+      "steel_jpy": 7021,
+      "alu_usd": "46.36～84.3",
+      "alu_jpy": "¥7,241～¥13,168"
+    },
+    {
+      "item": "有孔折板",
+      "material": "-",
+      "finish": "フッ素焼付",
+      "qty": 6,
+      "steel_usd": 52.95,
+      "steel_jpy": 8271,
+      "alu_usd": "53.4～91.32",
+      "alu_jpy": "¥8,341～¥14,264"
+    },
+    {
+      "item": "有孔折板",
+      "material": "AL2.5",
+      "finish": "素地",
+      "qty": 15,
+      "steel_usd": 54.07,
+      "steel_jpy": 8447,
+      "alu_usd": "53.4～91.32",
+      "alu_jpy": "¥8,341～¥14,264"
+    },
+    {
+      "item": "有孔折板",
+      "material": "-",
+      "finish": "素地＋内部焼付",
+      "qty": 36,
+      "steel_usd": 61.94,
+      "steel_jpy": 9675,
+      "alu_usd": "60.41～98.34",
+      "alu_jpy": "¥9,436～¥15,361"
+    },
+    {
+      "item": "パンチングパネル",
+      "material": "0.8",
+      "finish": "粉体焼付",
+      "qty": 1,
+      "steel_usd": "-",
+      "steel_jpy": "-",
+      "alu_usd": "-",
+      "alu_jpy": "-"
+    },
+    {
+      "item": "ブラインドボックス",
+      "material": "st1.5",
+      "finish": "両面粉体焼付",
+      "qty": 1,
+      "steel_usd": 42.56,
+      "steel_jpy": 6648,
+      "alu_usd": "-",
+      "alu_jpy": "-"
+    },
+    {
+      "item": "膳板",
+      "material": "st1.5",
+      "finish": "両面粉体焼付",
+      "qty": 1,
+      "steel_usd": 42.56,
+      "steel_jpy": 6648,
+      "alu_usd": "-",
+      "alu_jpy": "-"
+    },
+    {
+      "item": "チャンバーボックス",
+      "material": "-",
+      "finish": "-",
+      "qty": 1,
+      "steel_usd": 41.16,
+      "steel_jpy": 6429,
+      "alu_usd": "-",
+      "alu_jpy": "-"
+    },
+    {
+      "item": "笠木",
+      "material": "-",
+      "finish": "-",
+      "qty": 1,
+      "steel_usd": "-",
+      "steel_jpy": "-",
+      "alu_usd": "70.24～77.26",
+      "alu_jpy": "¥10,971～¥12,068"
+    },
+    {
+      "item": "グライト",
+      "material": "-",
+      "finish": "-",
+      "qty": 1,
+      "steel_usd": 28.81,
+      "steel_jpy": 4500,
+      "alu_usd": "-",
+      "alu_jpy": "-"
+    }
+  ]
+}

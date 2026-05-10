@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        .hidden { display: none !important; }
+        .error-msg {
+            color: #ef4444;
+            background: rgba(239, 68, 68, 0.1);
+            padding: 0.8rem;
+            border-radius: 8px;
+            font-size: 0.9rem;
+            margin-bottom: 1rem;
+            border: 1px solid rgba(239, 68, 68, 0.2);
+            text-align: center;
+        }
+        .success-msg {
+            color: #10b981;
+            background: rgba(16, 185, 129, 0.1);
+            padding: 0.8rem;
+            border-radius: 8px;
+            font-size: 0.9rem;
+            margin-bottom: 1rem;
+            border: 1px solid rgba(16, 185, 129, 0.2);
+            text-align: center;
+        }
+        .toggle-form {
+            text-align: center;
+            margin-top: 1.5rem;
+            font-size: 0.95rem;
+            color: var(--text-secondary);
+        }
+        .toggle-form a {
+            color: var(--accent-1);
+            text-decoration: none;
+            font-weight: 600;
+            cursor: pointer;
+            transition: color 0.3s ease;
+        }
+        .toggle-form a:hover {
+            color: #60a5fa;
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body class="login-body">
+    <div class="bg-blob blob-1"></div>
+    <div class="bg-blob blob-2"></div>
+    <div class="bg-blob blob-3"></div>
+
+    <div class="login-container">
+        <div class="glass-panel login-card">
+            
+            <!-- Login Form -->
+            <div id="login-view">
+                <div class="login-header">
+                    <div class="logo-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path>
+                        </svg>
+                    </div>
+                    <h1>Welcome Back</h1>
+                    <p>Sign in to your dashboard</p>
+                </div>
+                
+                <div id="login-error" class="error-msg hidden"></div>
+                <div id="login-success" class="success-msg hidden"></div>
+                
+                <form id="login-form" class="login-form">
+                    <div class="input-group">
+                        <label for="email">Email Address</label>
+                        <div class="input-wrapper">
+                            <svg class="input-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                                <polyline points="22,6 12,13 2,6"></polyline>
+                            </svg>
+                            <input type="email" id="email" placeholder="Enter your email" required>
+                        </div>
+                    </div>
+                    
+                    <div class="input-group">
+                        <label for="password">Password</label>
+                        <div class="input-wrapper">
+                            <svg class="input-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                                <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                            </svg>
+                            <input type="password" id="password" placeholder="Enter your password" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-actions">
+                        <label class="checkbox-wrapper">
+                            <input type="checkbox" id="remember">
+                            <span>Remember me</span>
+                        </label>
+                        <a id="forgot-password" class="forgot-link" style="cursor: pointer;">Forgot Password?</a>
+                    </div>
+                    
+                    <button type="submit" id="login-submit-btn" class="glass-btn primary-btn btn-block">
+                        Sign In
+                    </button>
+                    
+                    <div class="toggle-form">
+                        Don't have an account? <a id="go-to-signup" style="cursor: pointer;">Sign Up</a>
+                    </div>
+                </form>
+            </div>
+
+            <!-- Sign Up Form -->
+            <div id="signup-view" class="hidden">
+                <div class="login-header">
+                    <div class="logo-icon" style="background: linear-gradient(135deg, var(--accent-3), var(--accent-2)); box-shadow: 0 10px 25px rgba(236, 72, 153, 0.4);">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                            <circle cx="8.5" cy="7" r="4"></circle>
+                            <line x1="20" y1="8" x2="20" y2="14"></line>
+                            <line x1="23" y1="11" x2="17" y2="11"></line>
+                        </svg>
+                    </div>
+                    <h1>Create Account</h1>
+                    <p>Register to access the dashboard</p>
+                </div>
+                
+                <div id="signup-error" class="error-msg hidden"></div>
+                
+                <form id="signup-form" class="login-form">
+                    <div class="input-group">
+                        <label for="reg-email">Email Address</label>
+                        <div class="input-wrapper">
+                            <svg class="input-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                                <polyline points="22,6 12,13 2,6"></polyline>
+                            </svg>
+                            <input type="email" id="reg-email" placeholder="Enter your email address" required>
+                        </div>
+                    </div>
+                    
+                    <div class="input-group">
+                        <label for="reg-password">Password</label>
+                        <div class="input-wrapper">
+                            <svg class="input-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                                <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                            </svg>
+                            <input type="password" id="reg-password" placeholder="Create a password (min 6 chars)" required minlength="6">
+                        </div>
+                    </div>
+                    
+                    <button type="submit" id="signup-submit-btn" class="glass-btn primary-btn btn-block" style="background: linear-gradient(to right, var(--accent-3), var(--accent-2));">
+                        Sign Up
+                    </button>
+                    
+                    <div class="toggle-form">
+                        Already have an account? <a id="go-to-login" style="cursor: pointer;">Sign In</a>
+                    </div>
+                </form>
+            </div>
+            
+        </div>
+    </div>
+    
+    <script type="module">
+        import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
+        import { getAuth, createUserWithEmailAndPassword, signInWithEmailAndPassword, onAuthStateChanged, sendPasswordResetEmail } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js";
+
+        // Your web app's Firebase configuration
+        const firebaseConfig = {
+            apiKey: "AIzaSyAX-nGIYzvqRxoeB31LAOfdzJTrKXqsyZE",
+            authDomain: "project-3319676343211351776.firebaseapp.com",
+            projectId: "project-3319676343211351776",
+            storageBucket: "project-3319676343211351776.firebasestorage.app",
+            messagingSenderId: "660417115994",
+            appId: "1:660417115994:web:676dcb653a8ca5e662a563"
+        };
+
+        // Initialize Firebase
+        const app = initializeApp(firebaseConfig);
+        const auth = getAuth(app);
+
+        // Check auth state to redirect to dashboard if already logged in
+        onAuthStateChanged(auth, (user) => {
+            if (user) {
+                window.location.href = 'dashboard.html';
+            }
+        });
+
+        // DOM Elements
+        const loginView = document.getElementById('login-view');
+        const signupView = document.getElementById('signup-view');
+        
+        const loginForm = document.getElementById('login-form');
+        const signupForm = document.getElementById('signup-form');
+        
+        const loginError = document.getElementById('login-error');
+        const loginSuccess = document.getElementById('login-success');
+        const signupError = document.getElementById('signup-error');
+
+        // Toggle Views
+        document.getElementById('go-to-signup').addEventListener('click', () => {
+            loginView.classList.add('hidden');
+            signupView.classList.remove('hidden');
+            loginForm.reset();
+            loginError.classList.add('hidden');
+            loginSuccess.classList.add('hidden');
+        });
+
+        document.getElementById('go-to-login').addEventListener('click', () => {
+            signupView.classList.add('hidden');
+            loginView.classList.remove('hidden');
+            signupForm.reset();
+            signupError.classList.add('hidden');
+        });
+
+        // Forgot Password logic
+        document.getElementById('forgot-password').addEventListener('click', () => {
+            const email = document.getElementById('email').value.trim();
+            if (!email) {
+                loginError.textContent = "Please enter your email address first, then click 'Forgot Password?'.";
+                loginError.classList.remove('hidden');
+                return;
+            }
+            
+            sendPasswordResetEmail(auth, email)
+                .then(() => {
+                    loginError.classList.add('hidden');
+                    loginSuccess.textContent = "Password reset email sent! Check your inbox.";
+                    loginSuccess.classList.remove('hidden');
+                })
+                .catch((error) => {
+                    loginError.textContent = "Error: " + error.message;
+                    loginError.classList.remove('hidden');
+                });
+        });
+
+        // Handle Signup
+        signupForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            const email = document.getElementById('reg-email').value.trim();
+            const password = document.getElementById('reg-password').value;
+            const submitBtn = document.getElementById('signup-submit-btn');
+            
+            if (!email || !password) return;
+
+            submitBtn.innerHTML = '<span class="spinner"></span> Creating...';
+            signupError.classList.add('hidden');
+
+            createUserWithEmailAndPassword(auth, email, password)
+                .then((userCredential) => {
+                    // Success! It will automatically log them in and trigger onAuthStateChanged
+                })
+                .catch((error) => {
+                    submitBtn.innerHTML = 'Sign Up';
+                    let errorMsg = error.message;
+                    if (error.code === 'auth/email-already-in-use') {
+                        errorMsg = 'This email is already registered.';
+                    }
+                    signupError.textContent = errorMsg;
+                    signupError.classList.remove('hidden');
+                });
+        });
+
+        // Handle Login
+        loginForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            const email = document.getElementById('email').value.trim();
+            const password = document.getElementById('password').value;
+            const submitBtn = document.getElementById('login-submit-btn');
+            
+            if (!email || !password) return;
+
+            submitBtn.innerHTML = '<span class="spinner"></span> Logging in...';
+            loginError.classList.add('hidden');
+            loginSuccess.classList.add('hidden');
+
+            signInWithEmailAndPassword(auth, email, password)
+                .then((userCredential) => {
+                    // Success! onAuthStateChanged will handle the redirect
+                })
+                .catch((error) => {
+                    submitBtn.innerHTML = 'Sign In';
+                    loginError.textContent = 'Invalid email or password.';
+                    loginError.classList.remove('hidden');
+                });
+        });
+    </script>
+</body>
+</html>
